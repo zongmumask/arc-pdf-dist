@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Arc PDF Updates</title>
+    <link>https://zongmumask.github.io/arc-pdf-dist/appcast.xml</link>
+    <description>Most recent changes for Arc PDF</description>
+    <language>en</language>
+    <item>
+      <title>Arc PDF 2.0.10</title>
+      <pubDate>Fri, 06 Nov 2026 08:44:31 +0000</pubDate>
+      <sparkle:version>1103</sparkle:version>
+      <sparkle:shortVersionString>2.0.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/zongmumask/arc-pdf-dist/releases/download/v2.0.10/Arc.PDF-2.0.10.dmg" sparkle:edSignature="cnmEXua10HurhAujOQDL1IruJgBAe75rAHWis8cIbDOQKqJHDAqm/beXNhEy589mgq+B3qf30k/m/HpfL+GnAw==" length="11979524" type="application/octet-stream"/>
+    </item>
+
+  </channel>
+</rss>
