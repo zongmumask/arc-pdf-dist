@@ -6,12 +6,12 @@
     <description>Most recent changes for Arc PDF</description>
     <language>en</language>
     <item>
-      <title>Arc PDF 2.0.10</title>
-      <pubDate>Fri, 06 Nov 2026 08:44:31 +0000</pubDate>
-      <sparkle:version>1103</sparkle:version>
-      <sparkle:shortVersionString>2.0.10</sparkle:shortVersionString>
+      <title>Arc PDF 2.0.11</title>
+      <pubDate>Tue, 08 Dec 2026 02:23:08 +0000</pubDate>
+      <sparkle:version>1106</sparkle:version>
+      <sparkle:shortVersionString>2.0.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/zongmumask/arc-pdf-dist/releases/download/v2.0.10/Arc.PDF-2.0.10.dmg" sparkle:edSignature="cnmEXua10HurhAujOQDL1IruJgBAe75rAHWis8cIbDOQKqJHDAqm/beXNhEy589mgq+B3qf30k/m/HpfL+GnAw==" length="11979524" type="application/octet-stream"/>
+      <enclosure url="https://github.com/zongmumask/arc-pdf-dist/releases/download/v2.0.11/Arc.PDF-2.0.11.dmg" sparkle:edSignature="hOxHwib9Gp6b5G1OH9ZYnEJUW4rhiT5sAbJcF6mG7ARzb7ezVTF+6bkSPW3EMrG/KiTaqMvUfriVg6RM4Na6BQ==" length="12845994" type="application/octet-stream"/>
     </item>
 
   </channel>
